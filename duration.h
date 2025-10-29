@@ -5,7 +5,7 @@
 #include <stdexcept>
 #include <type_traits>
 
-namespace logsystem {
+namespace feng {
 
 /**
  * @brief time_point 对象年/月/日计算
